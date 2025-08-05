@@ -1,0 +1,167 @@
+[
+  {
+    "model": "knihovna.autor",
+    "pk": 1,
+    "fields": {
+      "jmeno": "Jan",
+      "prijmeni": "Novák",
+      "datum_narozeni": "1975-03-15",
+      "biografie": "Český spisovatel specializující se na historické romány."
+    }
+  },
+  {
+    "model": "knihovna.autor",
+    "pk": 2,
+    "fields": {
+      "jmeno": "Eva",
+      "prijmeni": "Dvořáková",
+      "datum_narozeni": "1980-07-22",
+      "biografie": "Moderní autorka detektivek a psychologických thrillerů."
+    }
+  },
+  {
+    "model": "knihovna.autor",
+    "pk": 3,
+    "fields": {
+      "jmeno": "Petr",
+      "prijmeni": "Svoboda",
+      "datum_narozeni": "1965-11-30",
+      "biografie": "Vědecký spisovatel a popularizátor vědy."
+    }
+  },
+  {
+    "model": "knihovna.autor",
+    "pk": 4,
+    "fields": {
+      "jmeno": "Marie",
+      "prijmeni": "Černá",
+      "datum_narozeni": "1990-01-10",
+      "biografie": "Současná básnice a esejistka."
+    }
+  },
+  {
+    "model": "knihovna.autor",
+    "pk": 5,
+    "fields": {
+      "jmeno": "Tomáš",
+      "prijmeni": "Procházka",
+      "datum_narozeni": "1978-09-05",
+      "biografie": "Specialista na fantasy literaturu."
+    }
+  },
+  {
+    "model": "knihovna.pobocka",
+    "pk": 1,
+    "fields": {
+      "nazev": "Hlavní knihovna",
+      "adresa": "Náměstí Republiky 5, Praha 1",
+      "telefon": "+420 222 111 333",
+      "email": "info@hlavniknihovna.cz"
+    }
+  },
+  {
+    "model": "knihovna.pobocka",
+    "pk": 2,
+    "fields": {
+      "nazev": "Městská knihovna Jižní Město",
+      "adresa": "U Stadionu 15, Praha 4",
+      "telefon": "+420 234 567 890",
+      "email": "jizni@knihovna-praha.cz"
+    }
+  },
+  {
+    "model": "knihovna.kniha",
+    "pk": 1,
+    "fields": {
+      "titul": "Stín hradu",
+      "isbn": "978-80-1234567-1",
+      "rok_vydani": 2020,
+      "popis": "Historický román o životě šlechty v 19. století.",
+      "pobocka": 1
+    }
+  },
+  {
+    "model": "knihovna.kniha_autori",
+    "pk": 1,
+    "fields": {
+      "kniha_id": 1,
+      "autor_id": 1
+    }
+  },
+  {
+    "model": "knihovna.kniha",
+    "pk": 2,
+    "fields": {
+      "titul": "Ztracený klíč",
+      "isbn": "978-80-1234567-2",
+      "rok_vydani": 2021,
+      "popis": "Detektivka plná záhad a neočekávaných obratů.",
+      "pobocka": 1
+    }
+  },
+  {
+    "model": "knihovna.kniha_autori",
+    "pk": 2,
+    "fields": {
+      "kniha_id": 2,
+      "autor_id": 2
+    }
+  },
+  {
+    "model": "knihovna.kniha",
+    "pk": 3,
+    "fields": {
+      "titul": "Tajemství vesmíru",
+      "isbn": "978-80-1234567-3",
+      "rok_vydani": 2019,
+      "popis": "Fascinující průvodce moderní astrofyzikou.",
+      "pobocka": 2
+    }
+  },
+  {
+    "model": "knihovna.kniha_autori",
+    "pk": 3,
+    "fields": {
+      "kniha_id": 3,
+      "autor_id": 3
+    }
+  },
+  {
+    "model": "knihovna.kniha",
+    "pk": 4,
+    "fields": {
+      "titul": "Jarní básně",
+      "isbn": "978-80-1234567-4",
+      "rok_vydani": 2022,
+      "popis": "Sbírka lyrických básní o přírodě a lásce.",
+      "pobocka": 2
+    }
+  },
+  {
+    "model": "knihovna.kniha_autori",
+    "pk": 4,
+    "fields": {
+      "kniha_id": 4,
+      "autor_id": 4
+    }
+  },
+  {
+    "model": "knihovna.kniha",
+    "pk": 5,
+    "fields": {
+      "titul": "Draci Temné země",
+      "isbn": "978-80-1234567-5",
+      "rok_vydani": 2023,
+      "popis": "Epické fantasy dobrodružství v podzemní říši draků.",
+      "pobocka": 1
+    }
+  },
+  {
+    "model": "knihovna.kniha_autori",
+    "pk": 5,
+    "fields": {
+      "kniha_id": 5,
+      "autor_id": 5
+    }
+  }
+]
