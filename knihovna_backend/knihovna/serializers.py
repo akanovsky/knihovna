@@ -15,7 +15,7 @@ class PobockaSerializer(serializers.ModelSerializer):
 
 
 class KnihaSerializer(serializers.ModelSerializer):
-    autoři_detail = AutorSerializer(source='autoři', many=True, read_only=True)
+    autoři_detail = AutorSerializer(source='autori', many=True, read_only=True)
     pobocka_detail = PobockaSerializer(source='pobocka', read_only=True)
 
     class Meta:
